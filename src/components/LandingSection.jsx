@@ -6,6 +6,7 @@ import { HiOutlineArrowNarrowDown } from "react-icons/hi";
 import LandingSectionCards from "./LandingSectionCards";
 import ContactForm from "./ContactForm";
 import resume from "../assets/SakinaVora_Resume.pdf";
+import { MdLocationPin } from "react-icons/md";
 
 import { useState } from "react";
 // import emailjs from "@emailjs/browser";
@@ -93,12 +94,27 @@ function LandingSection() {
           className="my-3 text-lg text-teal-100 text-center animate-slide-up"
           style={{ animationDelay: "0.2s" }}
         >
-          Frontend Developer with over 2 years of professional experience
-          building data-rich web applications
+          {/* Frontend Developer with over 2 years of professional experience
+          building data-rich web applications */}
+          Frontend Developer passionate about building responsive, user-friendly
+          web applications.
         </h2>
+        <p
+          className=" text-teal-200/80 italic text-center animate-slide-up"
+          style={{ animationDelay: "0.3s" }}
+        >
+          React · JavaScript · Tailwind CSS
+        </p>
+        <p
+          className="flex text-teal-200/80 italic text-center animate-slide-up"
+          style={{ animationDelay: "0.4s" }}
+        >
+          <MdLocationPin />
+          Navi Mumbai, Maharashtra
+        </p>
         <h2
           className="my-2 text-base text-teal-200/80 italic text-center animate-slide-up"
-          style={{ animationDelay: "0.4s" }}
+          style={{ animationDelay: "0.5s" }}
         >
           “From solving equations to crafting interfaces”
         </h2>

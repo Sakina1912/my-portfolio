@@ -13,8 +13,8 @@ const Project = () => {
       description:
         "A responsive task management application built with React, featuring task creation, editing, filtering, sorting, and organization. The project also demonstrates EmailJS integration, enabling users to send messages directly through the portfolio’s contact form.",
       image: Todo,
-      liveURL: "",
-      gitHubURL: "",
+      liveURL: "https://sakina1912.github.io/react-todo/",
+      gitHubURL: "https://github.com/Sakina1912/react-todo",
       tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
     },
     {
@@ -23,18 +23,18 @@ const Project = () => {
       description:
         "A responsive Kanban task management board built with React, allowing users to organize, track, and manage tasks through different workflow stages.",
       image: kanbanBoard,
-      liveURL: "",
-      gitHubURL: "",
+      liveURL: "https://sakina1912.github.io/Kanban_board/",
+      gitHubURL: "https://github.com/Sakina1912/Kanban_board",
       tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
     },
     {
       id: 3,
       title: "Movie Discovery App",
       description:
-        "A responsive movie discovery platform for exploring movies, ratings, genres, and detailed film information. Also with your own watch list and favorites.",
+        "Built a movie discovery app with React that integrates a movie API to browse and search movies, view movie details, and create a personalized watchlist for saving favorite movies.",
       image: movieHub,
-      liveURL: "",
-      gitHubURL: "",
+      liveURL: "https://sakina1912.github.io/IMDB_Clone/",
+      gitHubURL: "https://github.com/Sakina1912/IMDB_Clone",
       tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
     },
     {
@@ -43,18 +43,18 @@ const Project = () => {
       description:
         "A simple and responsive grocery list application built with React, allowing users to add, organize, and manage grocery items with persistent data stored in LocalStorage.",
       image: GroceryList,
-      liveURL: "",
-      gitHubURL: "",
+      liveURL: "https://sakina1912.github.io/Grocery-Shopping-App/",
+      gitHubURL: "https://github.com/Sakina1912/Grocery-Shopping-App",
       tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
     },
     {
       id: 5,
       title: "Expense Tracker",
       description:
-        "Track daily expenses, manage budgets, monitor remaining balances, and gain insights into spending patterns through an interactive dashboard and visual charts.",
+        "React-based expense tracker with Context API, localStorage persistence, and Recharts-powered visualizations for tracking and analyzing expenses.",
       image: ExpenseTracker,
-      liveURL: "",
-      gitHubURL: "",
+      liveURL: "https://sakina1912.github.io/Expense-Tracker/",
+      gitHubURL: "https://github.com/Sakina1912/Expense-Tracker",
       tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
     },
   ];
