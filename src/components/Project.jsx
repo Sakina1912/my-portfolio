@@ -1,74 +1,7 @@
 import React from "react";
-import Todo from "../assets/TodoProject.png";
-import kanbanBoard from "../assets/KanbanBoardProject.png";
-import movieHub from "../assets/Imdb_cloneProject.png";
-import GroceryList from "../assets/GroceryListProject.png";
-import ExpenseTracker from "../assets/ExpenseTrackerProject.png";
-import Tas_T_Treats from "../assets/Tas_T_Treats.png";
+import { projects } from "../data/projects";
 
 const Project = () => {
-  const projects = [
-    {
-      id: 1,
-      title: "Todo Application",
-      description:
-        "A responsive task management application built with React, featuring task creation, editing, filtering, sorting, and organization. The project also demonstrates EmailJS integration, enabling users to send messages directly through the portfolio’s contact form.",
-      image: Todo,
-      liveURL: "https://sakina1912.github.io/react-todo/",
-      gitHubURL: "https://github.com/Sakina1912/react-todo",
-      tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
-    },
-    {
-      id: 2,
-      title: "Visual Workflow Application",
-      description:
-        "A responsive Kanban task management board built with React, allowing users to organize, track, and manage tasks through different workflow stages.",
-      image: kanbanBoard,
-      liveURL: "https://sakina1912.github.io/Kanban_board/",
-      gitHubURL: "https://github.com/Sakina1912/Kanban_board",
-      tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
-    },
-    {
-      id: 3,
-      title: "Movie Discovery App",
-      description:
-        "Built a movie discovery app with React that integrates a movie API to browse and search movies, view movie details, and create a personalized watchlist for saving favorite movies.",
-      image: movieHub,
-      liveURL: "https://sakina1912.github.io/IMDB_Clone/",
-      gitHubURL: "https://github.com/Sakina1912/IMDB_Clone",
-      tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
-    },
-    {
-      id: 4,
-      title: "Grocero - Grocery Shopping App",
-      description:
-        "A simple and responsive grocery list application built with React, allowing users to add, organize, and manage grocery items with persistent data stored in LocalStorage.",
-      image: GroceryList,
-      liveURL: "https://sakina1912.github.io/Grocery-Shopping-App/",
-      gitHubURL: "https://github.com/Sakina1912/Grocery-Shopping-App",
-      tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
-    },
-    {
-      id: 5,
-      title: "Expense Tracker",
-      description:
-        "React-based expense tracker with Context API, localStorage persistence, and Recharts-powered visualizations for tracking and analyzing expenses.",
-      image: ExpenseTracker,
-      liveURL: "https://sakina1912.github.io/Expense-Tracker/",
-      gitHubURL: "https://github.com/Sakina1912/Expense-Tracker",
-      tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
-    },
-    {
-      id: 6,
-      title: "Tas_T_Treats (E-commerce)",
-      description:
-        "React-based e-commerce website for a homemade Indian snacks business featuring product variants, cart management, and a WhatsApp-based checkout flow. Used Context API and useReducer for centralized cart state management",
-      image: Tas_T_Treats,
-      liveURL: "https://sakina1912.github.io/Tas_T_Treats_ecomm/",
-      gitHubURL: "https://github.com/Sakina1912/Tas_T_Treats_ecomm",
-      tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
-    },
-  ];
   return (
     <section id="Projects">
       <div className="border-t-2 border-teal-200 py-8 mb-8"></div>

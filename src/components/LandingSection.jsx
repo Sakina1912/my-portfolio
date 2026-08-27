@@ -89,22 +89,27 @@ function LandingSection() {
           Hi, I'm{"  "}
           <span className="ml-3 text-teal-300">Sakina</span>
         </h1>
+        <h2 className="my-3 text-lg text-teal-100 text-center animate-slide-up">
+          Frontend Developer | React Developer
+        </h2>
 
-        <h2
+        <p
           className="my-3 text-lg text-teal-100 text-center animate-slide-up"
           style={{ animationDelay: "0.2s" }}
         >
           {/* Frontend Developer with over 2 years of professional experience
           building data-rich web applications */}
-          Frontend Developer passionate about building responsive, user-friendly
-          web applications.
-        </h2>
-        <p
+          {/* Frontend Developer passionate about building responsive, user-friendly
+          web applications. */}
+          I build responsive and user-friendly web applications using React,
+          JavaScript and Tailwind CSS.
+        </p>
+        {/* <p
           className=" text-teal-200/80 italic text-center animate-slide-up"
           style={{ animationDelay: "0.3s" }}
         >
           React · JavaScript · Tailwind CSS
-        </p>
+        </p> */}
         <p
           className="flex text-teal-200/80 italic text-center animate-slide-up"
           style={{ animationDelay: "0.4s" }}
