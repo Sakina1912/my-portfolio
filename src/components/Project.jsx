@@ -4,6 +4,7 @@ import kanbanBoard from "../assets/KanbanBoardProject.png";
 import movieHub from "../assets/Imdb_cloneProject.png";
 import GroceryList from "../assets/GroceryListProject.png";
 import ExpenseTracker from "../assets/ExpenseTrackerProject.png";
+import Tas_T_Treats from "../assets/Tas_T_Treats.png";
 
 const Project = () => {
   const projects = [
@@ -55,6 +56,16 @@ const Project = () => {
       image: ExpenseTracker,
       liveURL: "https://sakina1912.github.io/Expense-Tracker/",
       gitHubURL: "https://github.com/Sakina1912/Expense-Tracker",
+      tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
+    },
+    {
+      id: 6,
+      title: "Tas_T_Treats (E-commerce)",
+      description:
+        "React-based e-commerce website for a homemade Indian snacks business featuring product variants, cart management, and a WhatsApp-based checkout flow. Used Context API and useReducer for centralized cart state management",
+      image: Tas_T_Treats,
+      liveURL: "https://sakina1912.github.io/Tas_T_Treats_ecomm/",
+      gitHubURL: "https://github.com/Sakina1912/Tas_T_Treats_ecomm",
       tech_used: ["React", "Tailwind CSS", "JavaScript", "LocalStorage"],
     },
   ];
