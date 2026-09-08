@@ -64,12 +64,12 @@ const Project = () => {
                 {project.tech_used.join(", ")}
               </p> */}
               {project.tech_used.map((tech) => (
-                <button
+                <span
                   key={tech}
                   className="mr-2 mb-2 px-4 py-2 bg-teal-500 text-white rounded-full hover:bg-teal-600 transition-colors duration-300"
                 >
                   {tech}
-                </button>
+                </span>
               ))}
             </div>
           </div>

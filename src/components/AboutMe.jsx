@@ -2,13 +2,17 @@ import AboutMeCards from "./AboutMeCards";
 // import { motion } from "motion/react";
 import { motion } from "motion/react";
 const cardInfo = [
+  // {
+  //   title: "2+",
+  //   content: [
+  //     "Years Experience",
+  //     "Practical exposure",
+  //     "to development workflows",
+  //   ],
+  // },
   {
-    title: "2+",
-    content: [
-      "Years Experience",
-      "Practical exposure",
-      "to development workflows",
-    ],
+    title: "6",
+    content: ["React apps deployed", "All live, with source"],
   },
   {
     title: "10+",
