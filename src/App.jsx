@@ -1,7 +1,3 @@
-// import { useState } from "react";
-// import reactLogo from "./assets/react.svg";
-// import viteLogo from "./assets/vite.svg";
-// import heroImg from "./assets/hero.png";
 import "./App.css";
 import Navbar from "./components/Navbar";
 import LandingSection from "./components/LandingSection";
@@ -29,16 +25,16 @@ function App() {
         </div>
       </div>
       <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-32 bg-gradient-to-b from-white via-teal-50 to-white py-20">
-        <section id="About">
+        <section>
           <AboutMe />
         </section>
-        <section id="Experience">
+        <section>
           <Experience />
         </section>
-        <section id="Skills">
+        <section>
           <Skills />
         </section>
-        <section id="Projects">
+        <section>
           <Project />
         </section>
       </main>

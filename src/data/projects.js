@@ -1,9 +1,9 @@
-import Todo from "../assets/TodoProject.png";
-import kanbanBoard from "../assets/KanbanBoardProject.png";
-import movieHub from "../assets/Imdb_cloneProject.png";
-import GroceryList from "../assets/GroceryListProject.png";
-import ExpenseTracker from "../assets/ExpenseTrackerProject.png";
-import Tas_T_Treats from "../assets/Tas_T_Treats.png";
+import Todo from "../assets/TodoProject.webp";
+import kanbanBoard from "../assets/KanbanBoardProject.webp";
+import movieHub from "../assets/Imdb_cloneProject.webp";
+import GroceryList from "../assets/GroceryListProject.webp";
+import ExpenseTracker from "../assets/ExpenseTrackerProject.webp";
+import Tas_T_Treats from "../assets/Tas_T_Treats.webp";
 
 export const projects = [
   {

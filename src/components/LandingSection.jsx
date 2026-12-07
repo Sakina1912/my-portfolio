@@ -128,20 +128,27 @@ function LandingSection() {
         className="flex flex-wrap flex-col sm:flex-row items-center justify-center gap-4 mt-2 animate-slide-up"
         style={{ animationDelay: "0.6s" }}
       >
-        <button className="bg-gradient-to-r from-teal-600 to-teal-500 px-8 py-3 text-white font-semibold rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-teal-500/40 hover:scale-105 w-full sm:w-auto text-center">
-          <a href="#Projects">View My Work</a>
-        </button>
+        <a
+          href="#Projects"
+          className="inline-block bg-gradient-to-r from-teal-600 to-teal-500 px-8 py-3 text-white font-semibold rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-teal-500/40 hover:scale-105 w-full sm:w-auto text-center"
+        >
+          View My Work
+        </a>
         <button
           onClick={() => setShowContactForm(true)}
           className="border-2 border-teal-400/50 px-8 py-3 text-teal-100 font-semibold rounded-full hover:bg-teal-600/20 hover:border-teal-400 transition-all duration-300 hover:shadow-lg hover:shadow-teal-500/20 hover:scale-105 w-full sm:w-auto text-center"
         >
           Get in Touch
         </button>
-        <button className="bg-gradient-to-r from-teal-600 to-teal-500 px-8 py-3 text-white font-semibold rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-teal-500/40 hover:scale-105 w-full sm:w-auto text-center">
-          <a href={resume} download className="...">
-            Download Resume
-          </a>
-        </button>
+        <a
+          href={resume}
+          download
+          data-goatcounter-click="download-resume"
+          data-goatcounter-title="Download Resume"
+          className="inline-block bg-gradient-to-r from-teal-600 to-teal-500 px-8 py-3 text-white font-semibold rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-teal-500/40 hover:scale-105 w-full sm:w-auto text-center"
+        >
+          Download Resume
+        </a>
         {showContactForm && (
           // <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50">
           //   <div className="bg-white/98 backdrop-blur-xl rounded-2xl p-8 w-[90%] max-w-lg shadow-2xl shadow-black/30 relative border border-teal-200">
