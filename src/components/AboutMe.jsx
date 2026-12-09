@@ -33,12 +33,12 @@ function AboutMe() {
   return (
     <section id="About" className="py-16">
       <div className="max-w-6xl mx-auto px-4">
-        <h1 className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-teal-900">
+        <h1 className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-heading">
           About Me
         </h1>
         <div className="w-24 h-1 bg-gradient-to-r from-teal-500 to-teal-400 mx-auto rounded-full mb-8"></div>
         <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-8 p-5">
-          <div className="space-y-4 leading-relaxed text-teal-900 text-justify">
+          <div className="space-y-4 leading-relaxed text-body text-justify">
             <p>
               My interest in web development began at a young age, when
               experimenting with simple HTML and CSS sparked a genuine

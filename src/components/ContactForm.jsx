@@ -46,16 +46,16 @@ const ContactForm = ({ setShowContactForm }) => {
     }
   };
   return (
-    <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50">
-      <div className="bg-white/98 backdrop-blur-xl rounded-2xl p-8 w-[90%] max-w-lg shadow-2xl shadow-black/30 relative border border-teal-200">
+    <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-[110]">
+      <div className="bg-surface backdrop-blur-xl rounded-2xl p-8 w-[90%] max-w-lg shadow-2xl shadow-black/30 relative border border-line/60">
         <button
           onClick={() => setShowContactForm(false)}
-          className="absolute top-4 right-4 text-3xl text-teal-400 hover:text-teal-900 transition-colors"
+          className="absolute top-4 right-4 text-3xl text-icon hover:text-heading transition-colors"
         >
           ×
         </button>
 
-        <h2 className="text-3xl font-bold mb-6 text-teal-900">Get In Touch</h2>
+        <h2 className="text-3xl font-bold mb-6 text-heading">Get In Touch</h2>
 
         <form onSubmit={sendEmail} className="flex flex-col gap-4">
           <input
@@ -64,7 +64,7 @@ const ContactForm = ({ setShowContactForm }) => {
             value={formData.name}
             onChange={handleChange}
             placeholder="Your Name"
-            className="border-2 border-teal-200 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-white/80"
+            className="border-2 border-line/60 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-surface text-heading placeholder:text-muted"
             required
           />
 
@@ -74,7 +74,7 @@ const ContactForm = ({ setShowContactForm }) => {
             value={formData.email}
             onChange={handleChange}
             placeholder="Your Email"
-            className="border-2 border-teal-200 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-white/80"
+            className="border-2 border-line/60 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-surface text-heading placeholder:text-muted"
             required
           />
 
@@ -84,7 +84,7 @@ const ContactForm = ({ setShowContactForm }) => {
             value={formData.message}
             onChange={handleChange}
             rows="5"
-            className="border-2 border-teal-200 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-white/80"
+            className="border-2 border-line/60 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-surface text-heading placeholder:text-muted"
             required
           />
 

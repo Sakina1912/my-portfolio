@@ -60,12 +60,11 @@ function Skills() {
     //     <li>HTML</li>
     //   </ul>
     // </>
-    <>
-      <div className="border-t-2 border-teal-200 py-8 mb-8"></div>
-      <h2
-        id="Skills"
-        className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-teal-900"
-      >
+    // id on the whole section (not just the heading) so the navbar can tell
+    // when you're anywhere inside Skills
+    <div id="Skills">
+      <div className="border-t-2 border-line/60 py-8 mb-8"></div>
+      <h2 className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-heading">
         Skills
       </h2>
       <div className="w-24 h-1 bg-gradient-to-r from-teal-500 to-teal-400 mx-auto rounded-full mb-8"></div>
@@ -74,7 +73,7 @@ function Skills() {
           return <SkillsCard key={`${info.title}`} {...info} />;
         })}
       </div>
-    </>
+    </div>
   );
 }
 

@@ -6,6 +6,7 @@ import Experience from "./components/Experience";
 import Skills from "./components/Skills";
 import Contact from "./components/Contact";
 import Project from "./components/Project";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   // const [count, setCount] = useState(0);
@@ -24,7 +25,7 @@ function App() {
           </main>
         </div>
       </div>
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-32 bg-gradient-to-b from-white via-teal-50 to-white py-20">
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-32 bg-gradient-to-b from-page via-page-tint to-page py-20">
         <section>
           <AboutMe />
         </section>
@@ -41,6 +42,7 @@ function App() {
       <footer>
         <Contact />
       </footer>
+      <ScrollToTop />
     </>
   );
 }

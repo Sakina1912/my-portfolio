@@ -40,12 +40,12 @@ const ExperienceInfo = [
 function Experience() {
   return (
     <section id="Experience">
-      <div className="border-t-2 border-teal-200 py-8 mb-8"></div>
-      <h1 className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-teal-900">
+      <div className="border-t-2 border-line/60 py-8 mb-8"></div>
+      <h1 className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-heading">
         Experience
       </h1>
       <div className="w-24 h-1 bg-gradient-to-r from-teal-500 to-teal-400 mx-auto rounded-full mb-8"></div>
-      <p className="text-center my-6 text-teal-800 text-lg">
+      <p className="text-center my-6 text-body text-lg">
         A journey through my professional career, building innovative solutions
         and leading successful projects
       </p>
