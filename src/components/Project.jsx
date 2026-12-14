@@ -22,12 +22,11 @@ const Project = () => {
 
   return (
     <section id="Projects">
-      <div className="border-t-2 border-line/60 py-8 mb-8"></div>
-      <h1 className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-heading">
+      <h2 className="section-title">
         Featured Projects
-      </h1>
-      <div className="w-24 h-1 bg-gradient-to-r from-teal-500 to-teal-400 mx-auto rounded-full mb-8"></div>
-      <p className="text-center my-6 text-body text-lg">
+      </h2>
+      <div className="section-underline"></div>
+      <p className="section-subtitle">
         A selection of my recent work showcasing various technologies and design
         approaches
       </p>
@@ -37,7 +36,7 @@ const Project = () => {
           <div
             key={project.id}
             onClick={() => openProject(project)}
-            className="flex flex-col cursor-pointer overflow-hidden bg-surface/70 border border-line/60 rounded-xl shadow-sm hover:-translate-y-1 hover:border-teal-400/60 hover:shadow-xl hover:shadow-teal-500/10 transition-all duration-300 ease-out"
+            className="flex flex-col cursor-pointer overflow-hidden bg-surface/70 border border-line/60 rounded-xl shadow-sm hover:-translate-y-1 hover:border-brand-400/60 hover:shadow-xl hover:shadow-brand-500/10 transition-all duration-300 ease-out"
           >
             <div className="relative group overflow-hidden aspect-[16/10]">
               <img
@@ -58,7 +57,7 @@ const Project = () => {
                       onClick={(e) => e.stopPropagation()}
                       data-goatcounter-click={`demo-${project.title}`}
                       data-goatcounter-title={`Demo: ${project.title}`}
-                      className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-teal-900 shadow-lg transition hover:bg-teal-50"
+                      className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand-900 shadow-lg transition hover:bg-brand-50"
                     >
                       Demo
                     </a>
@@ -72,7 +71,7 @@ const Project = () => {
                       onClick={(e) => e.stopPropagation()}
                       data-goatcounter-click={`github-${project.title}`}
                       data-goatcounter-title={`GitHub: ${project.title}`}
-                      className="rounded-full bg-teal-600 px-4 py-2 text-sm font-semibold text-white shadow-lg transition hover:bg-teal-500"
+                      className="rounded-full bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-lg transition hover:bg-brand-500"
                     >
                       GitHub
                     </a>
@@ -82,9 +81,9 @@ const Project = () => {
             </div>
             <div className="p-4 flex flex-col flex-1">
               {/* line-clamp keeps every card the same height: long text gets "…" */}
-              <h2 className="text-heading text-lg font-semibold mb-1 line-clamp-1">
+              <h3 className="text-heading text-lg font-semibold mb-1 line-clamp-1">
                 {project.title}
-              </h2>
+              </h3>
 
               <p className="mb-3 text-sm text-muted line-clamp-2">
                 {project.summary}
@@ -95,7 +94,7 @@ const Project = () => {
                 {project.tech_used.slice(0, MAX_CARD_TAGS).map((tech) => (
                   <span
                     key={tech}
-                    className="px-2 py-0.5 text-xs font-medium whitespace-nowrap bg-card text-body rounded-full"
+                    className="chip"
                   >
                     {tech}
                   </span>

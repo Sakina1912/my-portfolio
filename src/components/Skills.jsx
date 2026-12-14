@@ -1,44 +1,73 @@
 import SkillsCard from "./SkillsCard";
-import { FaAngular } from "react-icons/fa";
-import { FaHtml5 } from "react-icons/fa";
-import { FaCss3Alt } from "react-icons/fa";
+import CertificationsCard from "./CertificationsCard";
+import {
+  FaAngular,
+  FaHtml5,
+  FaCss3Alt,
+  FaReact,
+  FaNodeJs,
+  FaGitAlt,
+  FaGithub,
+  FaFigma,
+  FaPython,
+  FaSass,
+} from "react-icons/fa";
 import { IoLogoJavascript } from "react-icons/io5";
 import { BsTypescript } from "react-icons/bs";
-import { MdOutlineDesignServices } from "react-icons/md";
-import { FaReact } from "react-icons/fa";
 import { RiTailwindCssFill } from "react-icons/ri";
-import { FaNodeJs } from "react-icons/fa";
-import { SiExpress } from "react-icons/si";
-import { FaGitAlt } from "react-icons/fa";
-import { FaGithub } from "react-icons/fa";
+import {
+  SiExpress,
+  SiMongodb,
+  SiPrimeng,
+  SiReactrouter,
+  SiAxios,
+  SiLeetcode,
+  SiDotnet,
+} from "react-icons/si";
+import { DiMsqlServer } from "react-icons/di";
 import { VscVscode } from "react-icons/vsc";
-import { FaFigma } from "react-icons/fa";
-import { SiMongodb } from "react-icons/si";
+import { MdOutlineHub } from "react-icons/md";
+import { TbApi, TbChartBar, TbBrandCSharp, TbSql } from "react-icons/tb";
 
+// Skill groups, kept in sync with the résumé.
+// `note` (optional) shows a small line under the card title.
 const SkillsInfo = [
   {
-    title: "Professional Experience",
-    skills: [
-      { SkillName: "Angular 11", SkillIcon: FaAngular },
-      { SkillName: "HTML", SkillIcon: FaHtml5 },
-      { SkillName: "CSS", SkillIcon: FaCss3Alt },
-      { SkillName: "JavaScript", SkillIcon: IoLogoJavascript },
-      { SkillName: "TypeScript", SkillIcon: BsTypescript },
-      { SkillName: "UI/UX", SkillIcon: MdOutlineDesignServices },
-    ],
-  },
-  {
-    title: "Building with",
+    title: "Frontend",
     skills: [
       { SkillName: "React", SkillIcon: FaReact },
+      { SkillName: "JavaScript", SkillIcon: IoLogoJavascript },
+      { SkillName: "TypeScript", SkillIcon: BsTypescript },
+      { SkillName: "HTML", SkillIcon: FaHtml5 },
+      { SkillName: "CSS", SkillIcon: FaCss3Alt },
+      { SkillName: "SCSS", SkillIcon: FaSass },
       { SkillName: "Tailwind CSS", SkillIcon: RiTailwindCssFill },
-      { SkillName: "Node.js", SkillIcon: FaNodeJs },
-      { SkillName: "Express.js", SkillIcon: SiExpress },
-      { SkillName: "MongoDB", SkillIcon: SiMongodb },
+      { SkillName: "Angular", SkillIcon: FaAngular },
+      { SkillName: "PrimeNG", SkillIcon: SiPrimeng },
     ],
   },
   {
-    title: "Tools",
+    title: "React Ecosystem",
+    skills: [
+      { SkillName: "React Router", SkillIcon: SiReactrouter },
+      { SkillName: "Context API", SkillIcon: MdOutlineHub },
+      { SkillName: "Axios", SkillIcon: SiAxios },
+      { SkillName: "REST API integration", SkillIcon: TbApi },
+      { SkillName: "Recharts", SkillIcon: TbChartBar },
+    ],
+  },
+  {
+    title: "Backend & Data",
+    skills: [
+      { SkillName: "C#", SkillIcon: TbBrandCSharp },
+      { SkillName: "ASP.NET Core", SkillIcon: SiDotnet },
+      { SkillName: "MYSQL", SkillIcon: TbSql },
+      // { SkillName: "SQL Server", SkillIcon: DiMsqlServer },
+      { SkillName: "Python", SkillIcon: FaPython },
+    ],
+  },
+  {
+    title: "Tools & Design",
     skills: [
       { SkillName: "Git", SkillIcon: FaGitAlt },
       { SkillName: "GitHub", SkillIcon: FaGithub },
@@ -46,32 +75,44 @@ const SkillsInfo = [
       { SkillName: "Figma", SkillIcon: FaFigma },
     ],
   },
+  {
+    title: "Currently Learning",
+    note: "Scaler Full Stack program: backend modules in progress",
+    skills: [
+      { SkillName: "Node.js", SkillIcon: FaNodeJs },
+      { SkillName: "Express.js", SkillIcon: SiExpress },
+      { SkillName: "MongoDB", SkillIcon: SiMongodb },
+      { SkillName: "DSA (LeetCode)", SkillIcon: SiLeetcode },
+    ],
+  },
+];
+
+// Certifications & training, newest first (same as the résumé)
+const Certifications = [
+  {
+    name: "Full Stack Development",
+    issuer: "Scaler Academy",
+    date: "In progress",
+    inProgress: true,
+  },
+  { name: "Low-Level Design module", issuer: "Scaler Academy", date: "2026" },
+  { name: "Database and SQL", issuer: "Scaler", date: "Jan 2026" },
+  { name: "Responsive Web Design", issuer: "freeCodeCamp", date: "Oct 2020" },
 ];
 
 function Skills() {
   return (
-    // <>
-    //   <h1 className="text-5xl font-bold p-2 m-4 text-center bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
-    //     Skills
-    //   </h1>
-    //   <header>Professional Experience</header>
-    //   <ul>
-    //     <li>Angular 11</li>
-    //     <li>HTML</li>
-    //   </ul>
-    // </>
     // id on the whole section (not just the heading) so the navbar can tell
     // when you're anywhere inside Skills
     <div id="Skills">
-      <div className="border-t-2 border-line/60 py-8 mb-8"></div>
-      <h2 className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-heading">
-        Skills
-      </h2>
-      <div className="w-24 h-1 bg-gradient-to-r from-teal-500 to-teal-400 mx-auto rounded-full mb-8"></div>
-      <div className="flex flex-wrap gap-6 my-3">
-        {SkillsInfo.map((info) => {
-          return <SkillsCard key={`${info.title}`} {...info} />;
-        })}
+      <h2 className="section-title">Skills</h2>
+      <div className="section-underline"></div>
+      {/* 1 column on phones, 2 on tablets, 3 on laptops (5 skill cards + certifications = 2 rows of 3) */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {SkillsInfo.map((info) => (
+          <SkillsCard key={info.title} {...info} />
+        ))}
+        <CertificationsCard certifications={Certifications} />
       </div>
     </div>
   );

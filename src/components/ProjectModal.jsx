@@ -54,14 +54,24 @@ const ProjectModal = ({ project, onClose }) => {
         exit={{ opacity: 0, scale: 0.95, y: 20 }}
         transition={{ duration: 0.25, ease: "easeOut" }}
       >
-        <button
-          ref={closeButtonRef}
-          onClick={onClose}
-          aria-label="Close project details"
-          className="absolute top-3 right-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-surface/90 text-2xl text-accent shadow-md transition hover:bg-page-tint hover:text-heading"
-        >
-          ×
-        </button>
+        {/* Header: title + close button. sticky keeps both visible while
+            scrolling through a long project description */}
+        <header className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-line/60 bg-surface px-6 py-4 sm:px-8">
+          <h2
+            id="project-modal-title"
+            className="text-xl sm:text-3xl font-bold leading-snug text-heading"
+          >
+            {project.title}
+          </h2>
+          <button
+            ref={closeButtonRef}
+            onClick={onClose}
+            aria-label="Close project details"
+            className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full text-2xl text-accent transition hover:bg-page-tint hover:text-heading"
+          >
+            ×
+          </button>
+        </header>
 
         {/* Image / gallery */}
         <div className="bg-page-tint">
@@ -69,7 +79,7 @@ const ProjectModal = ({ project, onClose }) => {
             src={images[activeImage]}
             alt={`${project.title} screenshot ${activeImage + 1}`}
             // object-contain shows the whole screenshot (no cropping) in the modal
-            className="w-full aspect-video object-contain rounded-t-2xl"
+            className="w-full aspect-video object-contain"
           />
           {images.length > 1 && (
             <div className="flex gap-2 overflow-x-auto p-3">
@@ -80,7 +90,7 @@ const ProjectModal = ({ project, onClose }) => {
                   aria-label={`Show screenshot ${index + 1}`}
                   className={`flex-shrink-0 overflow-hidden rounded-lg border-2 transition ${
                     index === activeImage
-                      ? "border-teal-500"
+                      ? "border-brand-500"
                       : "border-transparent opacity-70 hover:opacity-100"
                   }`}
                 >
@@ -96,18 +106,11 @@ const ProjectModal = ({ project, onClose }) => {
         </div>
 
         <div className="p-6 sm:p-8">
-          <h2
-            id="project-modal-title"
-            className="text-2xl sm:text-3xl font-bold text-heading mb-4"
-          >
-            {project.title}
-          </h2>
-
           <div className="flex flex-wrap gap-2 mb-6">
             {project.tech_used.map((tech) => (
               <span
                 key={tech}
-                className="inline-block px-3 py-1 text-sm whitespace-nowrap bg-teal-500 text-white rounded-full"
+                className="tag"
               >
                 {tech}
               </span>
@@ -152,7 +155,7 @@ const ProjectModal = ({ project, onClose }) => {
                 onClick={() =>
                   trackEvent(`demo-${project.title}`, `Demo: ${project.title}`)
                 }
-                className="flex-1 text-center bg-gradient-to-r from-teal-600 to-teal-500 px-6 py-3 text-white font-semibold rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-teal-500/40"
+                className="flex-1 text-center bg-gradient-to-r from-brand-600 to-brand-500 px-6 py-3 text-white font-semibold rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-brand-500/40"
               >
                 Live Demo
               </a>
@@ -168,7 +171,7 @@ const ProjectModal = ({ project, onClose }) => {
                     `GitHub: ${project.title}`,
                   )
                 }
-                className="flex-1 text-center border-2 border-teal-500 px-6 py-3 text-accent font-semibold rounded-full transition-all duration-300 hover:bg-page-tint"
+                className="flex-1 text-center border-2 border-brand-500 px-6 py-3 text-accent font-semibold rounded-full transition-all duration-300 hover:bg-page-tint"
               >
                 View Code on GitHub
               </a>

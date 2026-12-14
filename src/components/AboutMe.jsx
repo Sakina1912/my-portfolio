@@ -1,23 +1,8 @@
 import AboutMeCards from "./AboutMeCards";
-// import { motion } from "motion/react";
 import { motion } from "motion/react";
+// The "1+ yr" and "6 React apps" numbers live in the hero (LandingSection),
+// so they aren't repeated here
 const cardInfo = [
-  // {
-  //   title: "2+",
-  //   content: [
-  //     "Years Experience",
-  //     "Practical exposure",
-  //     "to development workflows",
-  //   ],
-  // },
-  {
-    title: "6",
-    content: ["React apps deployed", "All live, with source"],
-  },
-  {
-    title: "10+",
-    content: ["Practice Projects", "Building end-to-end products"],
-  },
   {
     title: "Tech Stack",
     content: [
@@ -31,52 +16,56 @@ const cardInfo = [
 
 function AboutMe() {
   return (
-    <section id="About" className="py-16">
+    <section id="About">
       <div className="max-w-6xl mx-auto px-4">
-        <h1 className="p-2 m-4 text-center text-3xl sm:text-4xl md:text-5xl font-bold text-heading">
+        <h2 className="section-title">
           About Me
-        </h1>
-        <div className="w-24 h-1 bg-gradient-to-r from-teal-500 to-teal-400 mx-auto rounded-full mb-8"></div>
+        </h2>
+        <div className="section-underline"></div>
         <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-8 p-5">
-          <div className="space-y-4 leading-relaxed text-body text-justify">
+          <div className="space-y-4 leading-relaxed text-body max-w-prose">
+            {/* Key terms are bold so recruiters can pick them out while skimming */}
             <p>
-              My interest in web development began at a young age, when
-              experimenting with simple HTML and CSS sparked a genuine
-              fascination. The idea of creating something from scratch and
-              imagining that others could one day interact with it was
-              incredibly exciting. That early curiosity gradually turned into a
-              lasting passion for building intuitive and engaging web
-              experiences.
+              I&apos;m a frontend developer who enjoys turning ideas into
+              clean, responsive interfaces, currently building with{" "}
+              <strong className="font-semibold text-heading">
+                React, JavaScript and Tailwind CSS
+              </strong>
+              .
             </p>
             <p>
-              Although I pursued a background in mathematics, my inclination
-              toward web development never faded. Without a formal degree in
-              computer science, I chose to take the self-learning route and
-              began developing my skills independently. This journey led me to
-              secure an internship in Mumbai, where I gained valuable exposure
-              to real-world development and strengthened my foundation in
-              frontend technologies.
+              My path here wasn&apos;t a straight line. I studied{" "}
+              <strong className="font-semibold text-heading">
+                mathematics
+              </strong>{" "}
+              (a Master&apos;s degree), taught myself web development, and
+              spent{" "}
+              <strong className="font-semibold text-heading">
+                1+ year in production
+              </strong>{" "}
+              building data-heavy enterprise UIs in Angular and TypeScript at
+              Inquizity Metanoia in Mumbai.
             </p>
             <p>
-              Later, I took a career break to focus on an important phase of my
-              life — motherhood. While this time away from my professional
-              journey was deeply meaningful, my passion for development remained
-              strong. Now, I am actively working toward restarting my career and
-              expanding my skill set. I am currently pursuing a full-stack
-              development program with Scaler, with the goal of building
-              end-to-end applications and growing as a well-rounded developer.
+              After a career break for motherhood, I&apos;ve retrained in React
+              and{" "}
+              <strong className="font-semibold text-heading">
+                built and deployed six React apps
+              </strong>
+              , including a full e-commerce storefront. I&apos;m now on{" "}
+              <strong className="font-semibold text-heading">
+                Scaler&apos;s Full Stack Development program
+              </strong>{" "}
+              to grow into end-to-end development.
             </p>
-            {/* <p>
-              Dynamic Frontend Engineer and UI/UX Developer with 2 years of
-              professional experience creating responsive, user-centric web
-              applications, returning to the workforce after a structured career
-              break for family leadership. Proficient in translating complex
-              wireframes into high-performance code using HTML, CSS, JavaScript,
-              and modern frameworks. Adept at balancing aesthetic design with
-              technical functionality, bringing renewed focus, time-management
-              skills, and a passion for modern web technologies to a
-              collaborative development team.
-            </p> */}
+            <p>
+              I bring a mathematician&apos;s eye for logic and structure, and
+              real care for the small details users notice.
+            </p>
+            <p className="font-semibold text-heading">
+              Available immediately for frontend or React roles: Mumbai, remote,
+              or anywhere in India (open to relocation).
+            </p>
           </div>
           {/* cards  */}
           <div className="flex flex-col gap-4 mx-5">

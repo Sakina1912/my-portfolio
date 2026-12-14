@@ -13,9 +13,9 @@ function App() {
 
   return (
     <>
-      <div className="relative min-h-screen w-full overflow-x-hidden bg-gradient-to-br from-teal-950 via-teal-900 to-teal-950">
+      <div className="relative min-h-screen w-full overflow-x-hidden bg-gradient-to-br from-brand-950 via-brand-900 to-brand-950">
         {/* Background overlay */}
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-teal-800/20 via-transparent to-teal-800/10" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-brand-800/20 via-transparent to-brand-800/10" />
 
         <div className="relative z-10 flex min-h-screen flex-col">
           <Navbar />
@@ -25,20 +25,26 @@ function App() {
           </main>
         </div>
       </div>
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-32 bg-gradient-to-b from-page via-page-tint to-page py-20">
-        <section>
-          <AboutMe />
-        </section>
-        <section>
-          <Experience />
-        </section>
-        <section>
-          <Skills />
-        </section>
-        <section>
-          <Project />
-        </section>
-      </main>
+      {/* Background spans the full width; only the content is limited to max-w-6xl */}
+      <div className="bg-gradient-to-b from-page via-page-tint to-page">
+        {/* Order chosen for recruiters: recent React work first, then
+            professional experience, skills, and the personal story last.
+            Keep NAV_LINKS in Navbar.jsx in the same order. */}
+        <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 py-20">
+          <section>
+            <Project />
+          </section>
+          <section>
+            <Experience />
+          </section>
+          <section>
+            <Skills />
+          </section>
+          <section>
+            <AboutMe />
+          </section>
+        </main>
+      </div>
       <footer>
         <Contact />
       </footer>

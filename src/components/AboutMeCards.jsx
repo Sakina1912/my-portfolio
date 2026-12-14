@@ -1,8 +1,7 @@
 function AboutMeCards({ title, children }) {
   return (
     <div
-      className="bg-card/40 backdrop-blur-xl border border-line/50 rounded-2xl p-6 hover:bg-card/60 hover:border-teal-400/60 transform hover:-translate-y-2 hover:shadow-xl hover:shadow-teal-500/10
-                            transition-all duration-400 ease-out flex flex-col justify-center items-center w-full min-h-[150px]"
+      className="card flex flex-col justify-center items-center w-full min-h-[150px]"
     >
       <h3 className="text-3xl font-bold text-center text-accent mb-3">
         {title}

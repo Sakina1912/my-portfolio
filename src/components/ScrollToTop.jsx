@@ -60,7 +60,7 @@ function ScrollToTop() {
           exit={{ opacity: 0, y: 16, scale: 0.9 }}
           transition={{ duration: 0.2 }}
           // z-[90]: above the page, below the navbar (100) and modals (110)
-          className="group fixed bottom-5 right-5 z-[90] flex h-14 w-14 items-center justify-center rounded-full bg-teal-600 text-white shadow-lg shadow-teal-900/30 transition-colors hover:bg-teal-500 sm:bottom-8 sm:right-8"
+          className="group fixed bottom-4 right-4 z-[90] flex h-11 w-11 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-brand-600 text-white shadow-lg shadow-brand-900/30 transition-colors hover:bg-brand-500 sm:bottom-8 sm:right-8"
         >
           {/* Progress ring. -rotate-90 makes it start at 12 o'clock */}
           <svg
@@ -87,10 +87,10 @@ function ScrollToTop() {
               strokeLinecap="round"
               strokeDasharray={CIRCUMFERENCE}
               strokeDashoffset={CIRCUMFERENCE * (1 - progress)}
-              className="stroke-teal-200"
+              className="stroke-brand-200"
             />
           </svg>
-          <HiArrowUp className="relative text-xl transition-transform group-hover:-translate-y-0.5" />
+          <HiArrowUp className="relative text-lg sm:text-xl transition-transform group-hover:-translate-y-0.5" />
         </motion.button>
       )}
     </AnimatePresence>

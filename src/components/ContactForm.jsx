@@ -64,7 +64,7 @@ const ContactForm = ({ setShowContactForm }) => {
             value={formData.name}
             onChange={handleChange}
             placeholder="Your Name"
-            className="border-2 border-line/60 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-surface text-heading placeholder:text-muted"
+            className="form-input"
             required
           />
 
@@ -74,7 +74,7 @@ const ContactForm = ({ setShowContactForm }) => {
             value={formData.email}
             onChange={handleChange}
             placeholder="Your Email"
-            className="border-2 border-line/60 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-surface text-heading placeholder:text-muted"
+            className="form-input"
             required
           />
 
@@ -84,13 +84,13 @@ const ContactForm = ({ setShowContactForm }) => {
             value={formData.message}
             onChange={handleChange}
             rows="5"
-            className="border-2 border-line/60 p-3 rounded-lg focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition-all bg-surface text-heading placeholder:text-muted"
+            className="form-input"
             required
           />
 
           <button
             type="submit"
-            className="bg-gradient-to-r from-teal-600 to-teal-500 text-white font-semibold py-3 rounded-lg hover:shadow-lg hover:shadow-teal-500/40 transition-all duration-300"
+            className="btn-primary rounded-lg hover:scale-100"
           >
             Send Message
           </button>

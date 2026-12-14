@@ -21,7 +21,7 @@ import Tas_T_Treats from "../assets/Tas_T_Treats.webp";
 export const projects = [
   {
     id: 1,
-    title: "Tas_T_Treats (E-commerce)",
+    title: "Tas-T Treats (E-commerce)",
     summary:
       "An e-commerce store for a homemade Indian snacks business with a persistent cart and WhatsApp checkout.",
     description:
@@ -109,8 +109,7 @@ export const projects = [
   {
     id: 4,
     title: "Visual Workflow Application",
-    summary:
-      "A Kanban board to create, edit and organise tasks by status.",
+    summary: "A Kanban board to create, edit and organise tasks by status.",
     description:
       "A task management Kanban board built with React. Users can create, edit and delete tasks and organise them into columns by status. Task updates are handled with React state, and the board is saved to localStorage so it's still there in the next session.",
     features: [
